@@ -4,17 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mobile Notary Services in NYC | By Appointment</title>
-  <meta name="description" content="Request a mobile notary appointment at your NYC home, office, or other agreed location. Share your document type, signer count, and witness needs.">
-  <meta name="theme-color" content="#01016c">
+  <meta name="description" content="Mobile notary services throughout NYC for powers of attorney, affidavits, estate-planning documents, business forms, acknowledgments and other signings. Home, office and law firm visits by appointment.">
+  <meta name="theme-color" content="#183c54">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mobilenotaryservices.nyc/">
+  <meta property="og:url" content="https://mobilenotaryservices.nyc/">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1614605844432-731c32334c49?auto=format&fit=crop&w=1600&q=85">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Mobile Notary Services in NYC | By Appointment">
-  <meta property="og:description" content="Request a mobile notary appointment at your NYC home, office, or other agreed location. Share your document type, signer count, and witness needs.">
+  <meta property="og:description" content="Mobile notary services throughout NYC for powers of attorney, affidavits, estate-planning documents, business forms, acknowledgments and other signings. Home, office and law firm visits by appointment.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "NYC Mobile Notary Services",
-  "description": "Request a mobile notary appointment at your NYC home, office, or other agreed location. Share your document type, signer count, and witness needs.",
+  "url": "https://mobilenotaryservices.nyc/",
+  "description": "Mobile notary services throughout NYC for powers of attorney, affidavits, estate-planning documents, business forms, acknowledgments and other signings. Home, office and law firm visits by appointment.",
   "areaServed": {
     "@type": "City",
     "name": "New York City"
@@ -35,7 +40,7 @@
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <style>
-    :root { color-scheme: light; --navy:#01016c; --ink:#161644; --gold:#e5be68; --paper:#fbf9f3; --line:#e7dfcd; }
+    :root { color-scheme: light; --navy:#183c54; --ink:#243746; --gold:#c9a05b; --paper:#fcfbf8; --line:#dee5e6; }
     * { box-sizing:border-box; }
     body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.6 system-ui,sans-serif; }
     a { color:inherit; text-underline-offset:.2em; }
@@ -47,17 +52,32 @@
     header { border-bottom:1px solid var(--line); }
     header a, .button { text-decoration:none; font-weight:700; }
     nav, .actions { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
-    .hero { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:center; padding-block:clamp(2rem,7vw,6rem); }
+    .brand-group{display:flex;align-items:center;gap:1.1rem;min-width:0}
+    .header-photo{width:245px;height:100px;object-fit:cover;object-position:center;border-radius:.55rem;display:block}
+    .banner{width:100%;height:220px;object-fit:cover;object-position:center 52%;border-radius:.75rem;display:block;margin:1.15rem 0 0}
+    .panel-photo{display:block;width:100%;height:158px;object-fit:cover;border-radius:.55rem;margin:0 0 1rem}
+    .eyebrow{font-size:.85rem;font-weight:800;letter-spacing:.11em;text-transform:uppercase;color:#91662e;margin:0 0 1rem}
+    .footer-brand{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
+    .footer-brand img{width:220px;max-width:100%;height:auto;object-fit:contain}
+    .footer-details{display:flex;flex-direction:column;gap:.2rem;max-width:285px}
+    .footer-image{width:220px;height:112px;object-fit:cover;border-radius:.5rem}
+    .footer-links{display:flex;flex-direction:column;gap:.38rem;align-items:flex-end}
+    .footer-links a{font-weight:650}
+    .offerings{background:white;border:1px solid var(--line);border-radius:.75rem;padding:1.5rem;margin-bottom:2rem}
+    .offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+    .offer-grid article{background:#f4f7f7;border:1px solid var(--line);border-radius:.5rem;padding:1.15rem}
+    .offer-grid h3{font-size:1.08rem;color:var(--navy)}
+    .hero { display:grid; grid-template-columns:1.08fr 1fr; gap:clamp(1.5rem,5vw,5rem); align-items:start; padding-block:1.5rem 2rem; }
     h1,h2,h3 { line-height:1.13; margin:0; }
     h1,h2 { font-family:Georgia,serif; }
     h1 { font-size:clamp(2.55rem,6.5vw,5.6rem); letter-spacing:-.045em; color:var(--navy); }
     h1 em { display:block; color:#77501a; font-weight:400; }
     h2 { font-size:clamp(1.8rem,3vw,2.6rem); }
-    .intro { font-size:1.125rem; max-width:55ch; margin-block:1.4rem; }
+    .intro { font-size:1.12rem;line-height:1.76; max-width:58ch; margin-block:1.4rem; }
     .button { display:inline-block; background:var(--navy); color:white; border-radius:.45rem; padding:.7rem 1rem; }
-    .panel { background:var(--navy); color:white; border-radius:1rem; padding:clamp(1.3rem,4vw,2.7rem); }
-    .panel h3 { color:var(--gold); }
-    .panel article { padding-top:1rem; margin-top:1rem; border-top:1px solid #ffffff40; }
+    .panel { background:#dcebf1; color:#223746; border:1px solid #b6d3df; border-radius:1rem; padding:clamp(1.3rem,3vw,2.2rem); }
+    .panel h2{color:#193c55}.panel h3 { color:#755020;font-size:1.1rem; }
+    .panel article { padding-top:1rem; margin-top:1rem; border-top:1px solid #a6c6d3; }
     article p { margin:.4rem 0 0; }
     .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.25rem; }
     .steps article { background:white; padding:1.25rem; border:1px solid var(--line); border-radius:.6rem; }
@@ -65,14 +85,14 @@
     details { border-bottom:1px solid var(--line); padding:1rem 0; }
     summary { cursor:pointer; font-weight:700; }
     details p { max-width:70ch; margin:.65rem 0 0; }
-    footer { border-top:1px solid var(--line); }
-    @media (max-width:720px) { .hero,.steps { grid-template-columns:1fr; } }
+    footer { border-top:1px solid #d6c59c;background:#172029;color:#f2ebdc;border-radius:.75rem;padding:1.5rem;gap:1.5rem;margin-bottom:1.5rem; }
+    @media (max-width:720px) { .hero,.steps,.offer-grid { grid-template-columns:1fr; } .brand-group{width:100%}.header-photo{width:160px;height:78px}header nav{justify-content:flex-start}.banner{height:150px}.footer-links{align-items:flex-start}.footer-image{width:100%;max-width:300px;height:105px} }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="wrap">
-    <a href="/">NYC Mobile Notary Services</a>
+    <div class="brand-group"><a href="/" aria-label="Mobile Notary Services NYC homepage"><img class="header-photo" src="https://images.unsplash.com/photo-1614605844432-731c32334c49?auto=format&fit=crop&w=720&q=80" alt="Notary professional signing and sealing a document"></a><a href="/">NYC Mobile Notary Services</a></div>
     <nav aria-label="Main navigation">
       <a href="#services">Services</a>
       <a href="#process">How it works</a>
@@ -82,20 +102,31 @@
   <main class="wrap" id="main">
     <section class="hero" aria-labelledby="headline">
       <div>
+        <p class="eyebrow">Professional mobile notarization throughout NYC</p>
         <h1 id="headline">Mobile Notary Services <em>in New York City</em></h1>
-        <p class="intro">Book a mobile notary to meet you at your home, office, or another agreed location in New York City. We coordinate appointments for individuals, businesses, and law offices.</p>
+        <p class="intro">Need important documents notarized without traveling to an office? NYC Mobile Notary Services brings professional, appointment-based notarization directly to homes, offices, law firms, healthcare facilities, and other agreed locations throughout New York City. We assist individuals, families, attorneys, and businesses with powers of attorney, affidavits and sworn statements, estate-planning and trust-related documents, business agreements, acknowledgments, and other documents requiring a notarial act. Whether you have a single signature or a multi-signer appointment, we review the document type, identification needs, location, and any witness requirements in advance so your visit is organized and convenient. Notarial services are provided in accordance with New York State requirements; we do not prepare legal documents or provide legal advice.</p>
         <div class="actions">
-          <a class="button" href="https://www.nycfingerprinting.net/contact">Request a quote</a>
+          <a class="button" href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Request a quote</a>
+          <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Text our team / Contact</a>
           <a href="tel:+17184506898">Call (718) 450-6898</a>
         </div>
         <p>Include the appointment address, document type, number of signers, and any witness requirements.</p>
       </div>
       <section class="panel" id="services" aria-labelledby="services-title">
-        <h2 id="services-title">Mobile notary appointments</h2>
+        <h2 id="services-title">Mobile notary appointments</h2><img class="panel-photo" src="https://images.unsplash.com/photo-1614605844432-731c32334c49?auto=format&fit=crop&w=720&q=80" alt="Professional notary assisting with a legal document">
         <article><h3>Home visits</h3><p>Arrange an appointment at your residence and share any building access instructions before the visit.</p></article>
         <article><h3>Office and law firm appointments</h3><p>Tell us how many signers and documents are involved so we can plan the visit.</p></article>
-        <article><h3>Appointments with witness requirements</h3><p>Let us know in advance if your documents call for witnesses. We’ll review the details and confirm what can be arranged.</p></article>
+        <article><h3>Estate planning &amp; witness arrangements</h3><p>Planning a power of attorney, trust or other estate-related signing? Tell us whether witnesses are required. Witnesses are coordinated separately when available.</p></article>
       </section>
+    </section>
+    <section class="offerings" aria-labelledby="offerings-title">
+      <h2 id="offerings-title">Documents we commonly notarize</h2>
+      <p>We provide general mobile notary assistance for a variety of personal, legal and business documents. Notarial requirements depend on the specific document and receiving authority.</p>
+      <div class="offer-grid">
+        <article><h3>Powers of attorney &amp; estate documents</h3><p>Powers of attorney, trusts, estate-related forms and other documents requiring acknowledgments or sworn statements.</p></article>
+        <article><h3>Affidavits &amp; personal documents</h3><p>Affidavits, declarations, consent forms, authorization letters and other eligible documents.</p></article>
+        <article><h3>Business &amp; professional documents</h3><p>Corporate forms, contracts, employment-related declarations and documents for law firms and professional offices.</p></article>
+      </div>
     </section>
     <section id="process" aria-labelledby="process-title">
       <h2 id="process-title">How it works</h2>
@@ -107,14 +138,24 @@
     </section>
     <section class="faq" aria-labelledby="faq-title">
       <h2 id="faq-title">Frequently asked questions</h2>
-      <details><summary>What should I have ready?</summary><p>Have your documents and identification available. Ask us before the appointment if you’re unsure what identification or signatures are needed.</p></details>
+      <details><summary>What should I have ready?</summary><p>Have the complete documents, all required signers, and valid identification available. Do not sign in advance unless the receiving party or notary has confirmed it is appropriate for the notarial act.</p></details>
       <details><summary>Can you meet me at my office?</summary><p>Yes, by appointment. Include the street address, floor or suite, and any instructions for the security desk.</p></details>
-      <details><summary>What if my document needs witnesses?</summary><p>Tell us how many witnesses the document calls for when you request the appointment so we can review your arrangements.</p></details>
+      <details><summary>What if my document needs witnesses?</summary><p>Let us know how many witnesses are required when requesting service. We can discuss witness arrangements, but witness availability and legal suitability must be confirmed before the visit.</p></details>
+      <details><summary>Can you notarize a power of attorney or trust document?</summary><p>We can assist with notarial acts required for eligible estate-planning documents. Please ask your attorney or document preparer which signatures and witnesses are required; we do not provide legal advice.</p></details>
     </section>
   </main>
   <footer class="wrap">
-    <a href="https://www.nycfingerprinting.net/">NYC Fingerprinting and Document Services</a>
-    <a href="mailto:contact@nycfingerprinting.net">Email our team</a>
+    <div class="footer-brand">
+      <a href="https://www.nycfingerprinting.net/" target="_blank" rel="noopener noreferrer" aria-label="NYC Fingerprinting and Document Services home"><img src="https://static.wixstatic.com/media/7249b6_b52504dd80924215a5bbeb13893455c7~mv2.png" alt="NYC Fingerprinting and Document Services logo"></a>
+      <div class="footer-details"><strong>Mobile Notary Services NYC</strong><span>A service of NYC Fingerprinting &amp; Document Services</span><span>Professional notarization at your home, office, or agreed location</span></div>
+    </div>
+    <img class="footer-image" src="https://images.unsplash.com/photo-1614605844432-731c32334c49?auto=format&fit=crop&w=720&q=80" alt="Notary stamp and document-signing session">
+    <div class="footer-links">
+      <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Request service</a>
+      <a href="https://www.nycfingerprinting.net/contact" target="_blank" rel="noopener noreferrer">Text our team / Contact</a>
+      <a href="tel:+17184506898">Call (718) 450-6898</a>
+      <a href="https://www.nycfingerprinting.net/" target="_blank" rel="noopener noreferrer">www.nycfingerprinting.net</a>
+    </div>
   </footer>
 </body>
 </html>
