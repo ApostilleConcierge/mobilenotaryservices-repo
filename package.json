@@ -1,0 +1,22 @@
+{
+  "name": "mobilenotaryservices-repo",
+  "version": "1.0.0",
+  "description": "Mobile Notary Services in NYC - Static website with Vercel Web Analytics",
+  "scripts": {
+    "dev": "python3 -m http.server 8000 || python -m SimpleHTTPServer 8000",
+    "build": "echo 'No build step required for static HTML'",
+    "lint": "echo 'No linter configured'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "mobile-notary",
+    "nyc",
+    "notary-services"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ApostilleConcierge/mobilenotaryservices-repo"
+  }
+}
