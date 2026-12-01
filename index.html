@@ -33,12 +33,11 @@
   }
 }
   </script>
-  <script>
-    window.va = window.va || function () {
-      (window.vaq = window.vaq || []).push(arguments);
-    };
+  <!-- Vercel Web Analytics -->
+  <script type="module">
+    import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@2/dist/index.js';
+    inject();
   </script>
-  <script defer src="/_vercel/insights/script.js"></script>
   <style>
     :root { color-scheme: light; --navy:#183c54; --ink:#243746; --gold:#c9a05b; --paper:#fcfbf8; --line:#dee5e6; }
     * { box-sizing:border-box; }
